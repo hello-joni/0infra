@@ -37,7 +37,6 @@
     ../../modules/home-manager/librewolf.nix
     ../../modules/home-manager/direnv.nix
     ../../modules/home-manager/zed.nix
-    ../../modules/home-manager/sweethome3d.nix
     ../../modules/home-manager/lightburn.nix
     ../../modules/home-manager/github.nix
     # ../../modules/home-manager/zephyr.nix
